@@ -1,0 +1,56 @@
+context_order,tissue,tissue_slug,scope,total_weighted_codons,method_id
+1,Adipose - Subcutaneous,adipose_subcutaneous,tissue,311279187.4499,genepad-independent-canonical-gene-weighted-v1
+2,Adipose - Visceral (Omentum),adipose_visceral_omentum,tissue,284185926.9606,genepad-independent-canonical-gene-weighted-v1
+3,Adrenal Gland,adrenal_gland,tissue,265616116.8411,genepad-independent-canonical-gene-weighted-v1
+4,Artery - Aorta,artery_aorta,tissue,395182030.0128,genepad-independent-canonical-gene-weighted-v1
+5,Artery - Coronary,artery_coronary,tissue,354541432.7546,genepad-independent-canonical-gene-weighted-v1
+6,Artery - Tibial,artery_tibial,tissue,393195951.4835,genepad-independent-canonical-gene-weighted-v1
+7,Bladder,bladder,tissue,321762026.1352,genepad-independent-canonical-gene-weighted-v1
+8,Brain - Amygdala,brain_amygdala,tissue,196919579.6256,genepad-independent-canonical-gene-weighted-v1
+9,Brain - Anterior cingulate cortex (BA24),brain_anterior_cingulate_cortex_ba24,tissue,218877680.2753,genepad-independent-canonical-gene-weighted-v1
+10,Brain - Caudate (basal ganglia),brain_caudate_basal_ganglia,tissue,208400413.8451,genepad-independent-canonical-gene-weighted-v1
+11,Brain - Cerebellar Hemisphere,brain_cerebellar_hemisphere,tissue,334695517.6343,genepad-independent-canonical-gene-weighted-v1
+12,Brain - Cerebellum,brain_cerebellum,tissue,333224321.1815,genepad-independent-canonical-gene-weighted-v1
+13,Brain - Cortex,brain_cortex,tissue,252949650.6661,genepad-independent-canonical-gene-weighted-v1
+14,Brain - Frontal Cortex (BA9),brain_frontal_cortex_ba9,tissue,256928681.9601,genepad-independent-canonical-gene-weighted-v1
+15,Brain - Hippocampus,brain_hippocampus,tissue,199224909.9023,genepad-independent-canonical-gene-weighted-v1
+16,Brain - Hypothalamus,brain_hypothalamus,tissue,209423334.8138,genepad-independent-canonical-gene-weighted-v1
+17,Brain - Nucleus accumbens (basal ganglia),brain_nucleus_accumbens_basal_ganglia,tissue,213122712.7277,genepad-independent-canonical-gene-weighted-v1
+18,Brain - Putamen (basal ganglia),brain_putamen_basal_ganglia,tissue,194835532.7748,genepad-independent-canonical-gene-weighted-v1
+19,Brain - Spinal cord (cervical c-1),brain_spinal_cord_cervical_c_1,tissue,236643551.6156,genepad-independent-canonical-gene-weighted-v1
+20,Brain - Substantia nigra,brain_substantia_nigra,tissue,197007194.695,genepad-independent-canonical-gene-weighted-v1
+21,Breast - Mammary Tissue,breast_mammary_tissue,tissue,288951744.0639,genepad-independent-canonical-gene-weighted-v1
+22,Cells - Cultured fibroblasts,cells_cultured_fibroblasts,tissue,422616024.2062,genepad-independent-canonical-gene-weighted-v1
+23,Cells - EBV-transformed lymphocytes,cells_ebv_transformed_lymphocytes,tissue,316076911.193,genepad-independent-canonical-gene-weighted-v1
+24,Cervix - Ectocervix,cervix_ectocervix,tissue,343327266.4719,genepad-independent-canonical-gene-weighted-v1
+25,Cervix - Endocervix,cervix_endocervix,tissue,357887846.8746,genepad-independent-canonical-gene-weighted-v1
+26,Colon - Sigmoid,colon_sigmoid,tissue,343932036.6392,genepad-independent-canonical-gene-weighted-v1
+27,Colon - Transverse,colon_transverse,tissue,260690335.9621,genepad-independent-canonical-gene-weighted-v1
+28,Esophagus - Gastroesophageal Junction,esophagus_gastroesophageal_junction,tissue,336924338.6413,genepad-independent-canonical-gene-weighted-v1
+29,Esophagus - Mucosa,esophagus_mucosa,tissue,315345481.0038,genepad-independent-canonical-gene-weighted-v1
+30,Esophagus - Muscularis,esophagus_muscularis,tissue,342542736.9686,genepad-independent-canonical-gene-weighted-v1
+31,Fallopian Tube,fallopian_tube,tissue,350283210.1811,genepad-independent-canonical-gene-weighted-v1
+32,Heart - Atrial Appendage,heart_atrial_appendage,tissue,241695444.6844,genepad-independent-canonical-gene-weighted-v1
+33,Heart - Left Ventricle,heart_left_ventricle,tissue,221893894.6123,genepad-independent-canonical-gene-weighted-v1
+34,Kidney - Cortex,kidney_cortex,tissue,187877370.418,genepad-independent-canonical-gene-weighted-v1
+35,Kidney - Medulla,kidney_medulla,tissue,210100318.5432,genepad-independent-canonical-gene-weighted-v1
+36,Liver,liver,tissue,240718448.3763,genepad-independent-canonical-gene-weighted-v1
+37,Lung,lung,tissue,332996543.4672,genepad-independent-canonical-gene-weighted-v1
+38,Minor Salivary Gland,minor_salivary_gland,tissue,257053412.0351,genepad-independent-canonical-gene-weighted-v1
+39,Muscle - Skeletal,muscle_skeletal,tissue,316224300.8489,genepad-independent-canonical-gene-weighted-v1
+40,Nerve - Tibial,nerve_tibial,tissue,364854351.8035,genepad-independent-canonical-gene-weighted-v1
+41,Ovary,ovary,tissue,349631291.3173,genepad-independent-canonical-gene-weighted-v1
+42,Pancreas,pancreas,tissue,271437538.218,genepad-independent-canonical-gene-weighted-v1
+43,Pituitary,pituitary,tissue,291677807.6109,genepad-independent-canonical-gene-weighted-v1
+44,Prostate,prostate,tissue,288565873.6668,genepad-independent-canonical-gene-weighted-v1
+45,Skin - Not Sun Exposed (Suprapubic),skin_not_sun_exposed_suprapubic,tissue,328644522.081,genepad-independent-canonical-gene-weighted-v1
+46,Skin - Sun Exposed (Lower leg),skin_sun_exposed_lower_leg,tissue,341703046.2145,genepad-independent-canonical-gene-weighted-v1
+47,Small Intestine - Terminal Ileum,small_intestine_terminal_ileum,tissue,261142631.4318,genepad-independent-canonical-gene-weighted-v1
+48,Spleen,spleen,tissue,279018345.5362,genepad-independent-canonical-gene-weighted-v1
+49,Stomach,stomach,tissue,240576441.3225,genepad-independent-canonical-gene-weighted-v1
+50,Testis,testis,tissue,311880384.409,genepad-independent-canonical-gene-weighted-v1
+51,Thyroid,thyroid,tissue,345786690.93,genepad-independent-canonical-gene-weighted-v1
+52,Uterus,uterus,tissue,376966566.846,genepad-independent-canonical-gene-weighted-v1
+53,Vagina,vagina,tissue,321676829.8631,genepad-independent-canonical-gene-weighted-v1
+54,Whole Blood,whole_blood,tissue,216517904.2608,genepad-independent-canonical-gene-weighted-v1
+55,Human - Representative CDS baseline,human_representative_cds_baseline,genomic_reference,11438524,genepad-independent-canonical-gene-weighted-v1

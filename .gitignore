@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.work/
+
+# Inputs downloaded from third parties are never product assets.
+data/external/
+data/raw/
+data/processed/
+
+# Reports made from the earlier TissueCoCoPUTs reference import are local-only.
+outputs/
+*.xlsx
+dist/
